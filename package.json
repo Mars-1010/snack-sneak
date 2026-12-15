@@ -1,0 +1,18 @@
+{
+  "name": "snack-sneak",
+  "private": true,
+  "version": "1.0.0",
+  "description": "上课偷吃零食 · 微信小游戏与网页共用的三消和时机挑战",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node test-desk.cjs && node test-school.cjs --model-only && node test-endless.cjs --model-only",
+    "test:all": "node test-desk.cjs && node test-native.cjs && node test-school.cjs && node test-endless.cjs",
+    "build": "node build.cjs",
+    "layouts": "node create-layouts.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.0",
+    "qrcode-terminal": "0.12.0"
+  }
+}

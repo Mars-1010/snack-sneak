@@ -1,0 +1,40 @@
+name: 试玩反馈
+description: 进不去、卡关、想改个玩法，都可以告诉我
+title: "[试玩] "
+body:
+  - type: markdown
+    attributes:
+      value: "这里的反馈会公开显示。请勿填写微信号、手机号、IP 或登录信息，截图请遮住个人信息。"
+  - type: dropdown
+    id: device
+    attributes:
+      label: 在哪里玩的？
+      options:
+        - 微信里打开的网页（苹果）
+        - 微信里打开的网页（安卓）
+        - 手机系统浏览器
+        - 电脑浏览器
+        - 微信开发者工具或小游戏体验版
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 哪一刻卡住了，或者觉得好玩？
+      description: 打不开的话，写下看到的提示和网络类型就行。打得开的话，说说关卡和当时的操作。
+    validations:
+      required: true
+  - type: dropdown
+    id: replay
+    attributes:
+      label: 第一局结束后，你怎么选？
+      options:
+        - 直接再开一局
+        - 想了想才继续
+        - 关掉了
+        - 没打开或没玩完
+  - type: textarea
+    id: change
+    attributes:
+      label: 只改一个地方，你会选什么？

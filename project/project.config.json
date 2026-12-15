@@ -1,0 +1,9 @@
+{
+  "description": "上课偷吃零食 · 猫老师别回头",
+  "compileType": "game",
+  "projectname": "judeng-snack",
+  "appid": "touristappid",
+  "setting": { "es6": true, "minified": true, "urlCheck": true, "postcss": false },
+  "packOptions": { "ignore": [] },
+  "condition": {}
+}
